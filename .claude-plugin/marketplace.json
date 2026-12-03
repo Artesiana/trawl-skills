@@ -1,0 +1,12 @@
+{
+  "name": "trawlmcp",
+  "description": "Trawl: an MCP server and skills for reading public social and Google Maps data.",
+  "owner": { "name": "Trawl", "url": "https://trawlmcp.com" },
+  "plugins": [
+    {
+      "name": "trawl",
+      "source": "./",
+      "description": "The Trawl MCP server and its skills: voice of customer, competitor watch, account brief, content research, launch monitor, review mining."
+    }
+  ]
+}
