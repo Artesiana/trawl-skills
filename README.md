@@ -5,20 +5,20 @@ LinkedIn, X, Instagram, Reddit, YouTube, TikTok, and Google Maps data for AI age
 
 | Skill | For |
 |---|---|
-| `trawl` | the call rules, and which job to use |
-| `voice-of-customer` | what people complain about, praise and ask for |
-| `competitor-watch` | a dated digest of what a company posts and hires for |
-| `account-brief` | one page on a company or a person before a call |
-| `content-research` | what works in a niche, and why |
-| `launch-monitor` | reactions to a launch, new since the last check |
-| `review-mining` | what customers say in the Google Maps reviews of places like yours |
+| `trawl` | any single read: the cheapest call for each question, and the call rules |
+| `voice-of-customer` | what people think of a product, a topic, a launch or a kind of place |
+| `competitor-watch` | what a company or a person is doing, also as a brief before a call |
+| `content-research` | why a post did well, what does well in a niche, and three post ideas from it |
+
+Since version 1.1.0, `account-brief` is part of `competitor-watch`, and `launch-monitor` and `review-mining` are part of
+`voice-of-customer`.
 
 ## Install
 
 The easiest way: paste this into your agent.
 
 ```
-Fetch https://trawlmcp.com/setup.md and follow it to set me up with Trawl.
+Fetch https://trawlmcp.com/setup.md and follow it to set me up with Trawl. Install its skills too.
 ```
 
 By hand, in Claude Code (skills and the MCP server in one plugin):

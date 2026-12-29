@@ -1,7 +1,7 @@
 {
   "name": "trawl",
   "displayName": "Trawl",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read public LinkedIn, X, Instagram, Reddit, YouTube, TikTok, and Google Maps data from your agent: the Trawl MCP server and the skills that use it.",
   "author": { "name": "Trawl", "url": "https://trawlmcp.com" },
   "homepage": "https://trawlmcp.com",

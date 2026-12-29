@@ -6,7 +6,7 @@
     {
       "name": "trawl",
       "source": "./",
-      "description": "The Trawl MCP server and its skills: voice of customer, competitor watch, account brief, content research, launch monitor, review mining."
+      "description": "The Trawl MCP server and its skills: voice of customer, competitor watch, content research."
     }
   ]
 }
