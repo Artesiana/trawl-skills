@@ -1,13 +1,13 @@
 {
   "name": "trawl",
   "displayName": "Trawl",
-  "version": "1.1.2",
-  "description": "Read public LinkedIn, X, Instagram, Reddit, YouTube, TikTok, and Google Maps data from your agent: the Trawl MCP server and the skills that use it.",
+  "version": "1.1.3",
+  "description": "Read Reddit in Claude, and public LinkedIn, X, YouTube, Instagram, TikTok and Google Maps pages too: the Trawl MCP server and the skills that use it.",
   "author": { "name": "Trawl", "url": "https://trawlmcp.com" },
   "homepage": "https://trawlmcp.com/?utm_source=github&utm_medium=directory&utm_campaign=trawl-skills",
   "repository": "https://github.com/Artesiana/trawl-skills",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://trawlmcp.com/privacy",
   "license": "MIT",
-  "keywords": ["mcp", "linkedin", "x", "instagram", "reddit", "youtube", "tiktok"]
+  "keywords": ["mcp", "reddit", "linkedin", "x", "youtube", "instagram", "tiktok"]
 }

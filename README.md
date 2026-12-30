@@ -1,7 +1,7 @@
 # Trawl skills
 
 The skills and the Claude Code plugin for [Trawl](https://trawlmcp.com/?utm_source=github&utm_medium=directory&utm_campaign=trawl-skills): an MCP server that reads public
-LinkedIn, X, Instagram, Reddit, YouTube, TikTok, and Google Maps data for AI agents.
+Reddit, LinkedIn, X, YouTube, Instagram, TikTok and Google Maps pages for AI agents.
 
 | Skill | For |
 |---|---|
