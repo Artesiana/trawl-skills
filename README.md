@@ -15,13 +15,7 @@ Since version 1.1.0, `account-brief` is part of `competitor-watch`, and `launch-
 
 ## Install
 
-The easiest way: paste this into your agent.
-
-```
-Fetch https://trawlmcp.com/setup.md and follow it to set me up with Trawl. Install its skills too.
-```
-
-By hand, in Claude Code (skills and the MCP server in one plugin):
+In Claude Code, skills and the MCP server come in one plugin:
 
 ```
 claude plugin marketplace add Artesiana/trawl-skills
@@ -31,7 +25,7 @@ claude plugin install trawl@trawlmcp
 In a session that is already running, type `/reload-plugins` to load it. Then sign in: type `/mcp`, pick
 `plugin:trawl:trawl` and choose Authenticate.
 
-In other agents (Codex, Cursor, VS Code, Windsurf, OpenCode and more), the skills:
+In another agent (Codex, Cursor, VS Code, Windsurf, OpenCode and more), follow https://trawlmcp.com/setup, or add the skills by hand:
 
 ```
 npx -y skills add Artesiana/trawl-skills --skill '*' --yes --global
@@ -39,3 +33,7 @@ npx -y skills add Artesiana/trawl-skills --skill '*' --yes --global
 
 and the server in the client's MCP settings: name `trawl`, URL `https://mcp.trawlmcp.com` (Streamable HTTP).
 Sign-in happens in the browser the first time the client connects.
+
+## License
+
+The [MIT license](LICENSE) covers the skills and manifests in this repository. The hosted service is separate.
