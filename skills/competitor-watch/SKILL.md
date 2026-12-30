@@ -1,6 +1,6 @@
 ---
 name: competitor-watch
-description: 'Use when the person asks what a company or a person is doing: "what is X posting", "what changed at X this week", "keep an eye on X", "who is X", "brief me before my call with X". A one-page brief from their newest LinkedIn and X posts, profile and job ads, with the trawl MCP server.'
+description: 'Use when the person asks what a company is doing, or wants a brief before a call: "what is our competitor posting", "what changed at X this week", "who are they hiring", "brief me before my call with X". A one-page brief from their newest LinkedIn and X posts, profile and job ads, with the trawl MCP server.'
 ---
 
 # Competitor watch

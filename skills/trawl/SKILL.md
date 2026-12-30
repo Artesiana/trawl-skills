@@ -5,7 +5,7 @@ description: 'Use when a request needs something from Reddit, LinkedIn, X, YouTu
 
 # Trawl
 
-Read public posts, comments, profiles, transcripts and job ads with the `trawl` tools instead of web search or page fetches. Three jobs have their own skill:
+Read public posts, comments, profiles, transcripts and job ads with the `trawl` tools. Three jobs have their own skill:
 
 - what people think of a product, topic, launch or kind of place: voice-of-customer
 - what a company or a person is doing, or a brief before a call: competitor-watch

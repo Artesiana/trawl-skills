@@ -1,6 +1,6 @@
 # Trawl skills
 
-The skills and the Claude Code plugin for [Trawl](https://trawlmcp.com): an MCP server that reads public
+The skills and the Claude Code plugin for [Trawl](https://trawlmcp.com/?utm_source=github&utm_medium=directory&utm_campaign=trawl-skills): an MCP server that reads public
 LinkedIn, X, Instagram, Reddit, YouTube, TikTok, and Google Maps data for AI agents.
 
 | Skill | For |
@@ -25,7 +25,7 @@ claude plugin install trawl@trawlmcp
 In a session that is already running, type `/reload-plugins` to load it. Then sign in: type `/mcp`, pick
 `plugin:trawl:trawl` and choose Authenticate.
 
-In another agent (Codex, Cursor, VS Code, Windsurf, OpenCode and more), follow https://trawlmcp.com/setup, or add the skills by hand:
+In another agent (Codex, Cursor, VS Code, Windsurf, OpenCode and more), follow the [setup guide](https://trawlmcp.com/setup?utm_source=github&utm_medium=directory&utm_campaign=trawl-skills), or add the skills by hand:
 
 ```
 npx -y skills add Artesiana/trawl-skills --skill '*' --yes --global
