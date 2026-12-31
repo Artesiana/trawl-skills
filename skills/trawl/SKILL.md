@@ -31,7 +31,7 @@ One call answers most questions. Start here and stop as soon as you can answer:
 
 - Every item costs credits, text does not: `text_chars: 1000` on a search or list returns longer posts for the same price and saves a second read. `limit` goes up to 25.
 - Ask before a job needs more than 200 credits, and name the price. A free account has 1,000 a month.
-- One read at a time: wait for each answer before the next call.
+- At most 3 reads at once; more wait in line.
 - `running` means not read yet: repeat the same call after 20 seconds until the answer is there. It is charged once, and repeating an answered call within 10 minutes is free.
 - Write `linkedin:company/<slug>` or `linkedin:in/<slug>`; a bare `linkedin:<name>` is refused. If you do not know the slug or handle, find it on the company's website or ask.
 - For one account's posts use `list_posts`; an X search with from: can come back empty although the account has posts.

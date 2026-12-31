@@ -2,7 +2,8 @@
   "mcpServers": {
     "trawl": {
       "type": "http",
-      "url": "https://mcp.trawlmcp.com"
+      "url": "https://mcp.trawlmcp.com",
+      "headers": { "X-Trawl-Plugin": "1" }
     }
   }
 }
