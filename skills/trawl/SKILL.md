@@ -5,11 +5,12 @@ description: 'Use when a request needs something from Reddit, LinkedIn, X, YouTu
 
 # Trawl
 
-Read public posts, comments, profiles, transcripts and job ads with the `trawl` tools. Three jobs have their own skill:
+Read public posts, comments, profiles, transcripts and job ads with the `trawl` tools. Four jobs have their own skill:
 
 - what people think of a product, topic, launch or kind of place: voice-of-customer
 - what a company or a person is doing, or a brief before a call: competitor-watch
 - what to post, and what does well in a niche: content-research
+- threads, subreddits and replies on Reddit: reddit-research
 
 ## The cheapest call
 
@@ -34,6 +35,7 @@ One call answers most questions. Start here and stop as soon as you can answer:
 - At most 3 reads at once; more wait in line.
 - `running` means not read yet: repeat the same call after 20 seconds until the answer is there. It is charged once, and repeating an answered call within 10 minutes is free.
 - Write `linkedin:company/<slug>` or `linkedin:in/<slug>`; a bare `linkedin:<name>` is refused. If you do not know the slug or handle, find it on the company's website or ask.
+- Search in the language of the people the question is about, with the words they would use. A question in Japanese, or about customers in Brazil, needs posts in Japanese or Portuguese. Most of Reddit is English, so start on X, where the two-letter code after "lang:" keeps one language: `search_posts {"platform": "x", "query": "<topic> lang:ja", "limit": 10}` (11 credits). Add an English search only if the person wants opinions from everywhere; if the first search finds too little, offer one with its price.
 - For one account's posts use `list_posts`; an X search with from: can come back empty although the account has posts.
 - Instagram search takes one hashtag: `search_posts {"platform": "instagram", "query": "#<topic>", "limit": 5}` (60 credits). Google Maps places need the URL that `search_places` returns.
 - An error costs nothing and says what to do next.

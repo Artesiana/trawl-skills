@@ -8,6 +8,7 @@ Reddit, LinkedIn, X, YouTube, Instagram, TikTok and Google Maps pages for AI age
 | `trawl` | any single read: the cheapest call for each question, and the call rules |
 | `voice-of-customer` | what people think of a product, a topic, a launch or a kind of place |
 | `competitor-watch` | what a company or a person is doing, also as a brief before a call |
+| `reddit-research` | which subreddits and threads discuss a topic, and what the replies say |
 | `content-research` | why a post did well, what does well in a niche, and three post ideas from it |
 
 Since version 1.1.0, `account-brief` is part of `competitor-watch`, and `launch-monitor` and `review-mining` are part of
