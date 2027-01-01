@@ -1,7 +1,7 @@
 {
   "name": "trawl",
   "displayName": "Trawl",
-  "version": "1.1.4",
+  "version": "1.2.0",
   "description": "Read Reddit in Claude, and public LinkedIn, X, YouTube, Instagram, TikTok and Google Maps pages too: the Trawl MCP server and the skills that use it.",
   "author": { "name": "Trawl", "url": "https://trawlmcp.com" },
   "homepage": "https://trawlmcp.com/?utm_source=github&utm_medium=directory&utm_campaign=trawl-skills",
